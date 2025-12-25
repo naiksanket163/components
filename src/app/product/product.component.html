@@ -1,0 +1,31 @@
+
+
+
+<div [innerHTML]="demohtml">
+
+</div>
+
+
+
+
+<p class="alert alert-dark">
+    This is product 
+   <strong> {{product_name}}</strong>
+    with id <strong>{{product_id}}</strong> 
+</p>
+
+
+<div class="form-group">
+    <input
+    required
+    type="text" class="form-control">
+</div>
+
+<button 
+[disabled]="!isFormValid"
+class="btn btn-primary">
+    Add Product
+</button>
+
+
+<!-- <img [src]="imgSrc"> -->

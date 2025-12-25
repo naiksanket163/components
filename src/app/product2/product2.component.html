@@ -1,0 +1,21 @@
+
+<p class="alert alert-info mt-5">
+    This is product
+    <strong>{{product_name2}}</strong>
+    with id <strong>{{product_id2}}</strong>
+</p>
+
+
+
+<div class="form-group">
+    <input
+    required 
+    type="text" class="form-control">
+</div>
+
+
+<button 
+[disabled]="!isFormValid"
+class="btn btn-primary">
+    Add Product
+</button>
